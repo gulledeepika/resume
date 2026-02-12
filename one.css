@@ -1,0 +1,40 @@
+h1{
+    text-align: center;
+}
+
+h2{
+    text-align: center;
+}
+
+h1,h2,h3{
+    margin: 3px 0;
+}
+
+.career {
+    margin-top: 20px;
+}
+
+.objective{
+    margin-bottom: 20px;
+}
+
+h3+p{
+    margin-bottom: 20px;
+}
+
+h3{
+    border-top: 1px solid #000;
+    margin: 20px 0 14px;
+}
+
+h3{
+    text-decoration: underline;
+}
+
+h3{
+    color: purple;
+}
+
+h2{
+    font-size: large;
+}
